@@ -36,8 +36,8 @@ The file version of the windows settings. [TOML spec here](https://toml.io/en/v1
 
 Defaults:
 ```toml
-window_mode = "Windowed" # Optional. Used by Winit to decide the type of fullscreen of the window, or whether it is fullscreen. Default values: `Windowed`, `BorderlessFullscreen`, `SizedFullscreen`, `Fullscreen`
-display_server_protocol = "Auto" # Optional, Linux only. Used by Winit to decide whether to start the window with Xorg or Wayland
+window_mode = "Windowed" # Optional. Used by Winit to decide the type of fullscreen of the window, or whether it is fullscreen. Possible values: `Windowed`, `BorderlessFullscreen`, `SizedFullscreen`, `Fullscreen`
+display_server_protocol = "Auto" # Optional, Linux only. Used by Winit to decide whether to start the window with Xorg or Wayland. Possible values: `Auto`, `Xorg`, `Wayland`
 
 [backends] # Optional, each variable must be included if specified. Used by Wgpu to decide which GPU backend to render with
 vulkan = true
