@@ -39,8 +39,10 @@ See [Basics](Basics) and [Advanced Topics](Advanced-Topics)
 # FAQ & Troubleshooting
 1. Can I use Stencil2 for general purpose map annotating?
    * You technically can, though it's not recommended
-2. I found a bug / problem with one of your programs!
-   * Open an issue under the relevant program's GitHub repository, and check if your issue is a duplicate of another one
+2. I found a bug / problem! / Stencil2 crashed on me!
+   * In the data directory, check under the TODO folder for the latest panic log for an error message.
+     * If it's to do with toml deserialisation, check that your toml files are syntactically correct.
+   * Otherwise, open an issue in this repository, and check if your issue is a duplicate of another one
    * (You can also DM me on Discord, but if you have a GitHub account **please** use issues)
 3. Tiles don't show up!
    * Try reopening Stencil2. This is known to fix the issue on macOS
