@@ -1,5 +1,5 @@
 # Layout
-todo image
+![](https://raw.githubusercontent.com/MRT-Map/stencil/main/.github/wiki/stencil.png)
 
 # Component Creation
 ## Points
