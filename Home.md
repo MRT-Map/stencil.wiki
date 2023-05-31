@@ -36,11 +36,15 @@ Stencil2 is a software maintained and built by the MRT Mapping Organisation to e
 # Usage
 See [Basics](Basics) and [Advanced Topics](Advanced-Topics)
 
-# FAQ
+# FAQ & Troubleshooting
 1. Can I use Stencil2 for general purpose map annotating?
    * You technically can, though it's not recommended
 2. I found a bug / problem with one of your programs!
    * Open an issue under the relevant program's GitHub repository, and check if your issue is a duplicate of another one
    * (You can also DM me on Discord, but if you have a GitHub account **please** use issues)
+3. Tiles don't show up!
+   * Try reopening Stencil2. This is known to fix the issue on macOS
+   * If not, open up the window settings / `window_settings.toml` and try disabling one of the backends and then restarting to see if it fixes the issue. This is known to fix the issue on Windows
+   * Otherwise, raise an issue (recommended) or contact 7d
 
 
