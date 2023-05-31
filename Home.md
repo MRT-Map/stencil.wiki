@@ -34,7 +34,7 @@ Stencil2 is a software maintained and built by the MRT Mapping Organisation to e
     * `makepkg -si`
 
 # Usage
-See (Basics)[Basics] and (Advanced Topics)[Advanced Topics]
+See [Basics](Basics) and [Advanced Topics](Advanced Topics)
 
 # FAQ
 1. Can I use stencil for general purpose map annotating?
