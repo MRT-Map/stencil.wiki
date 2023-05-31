@@ -27,8 +27,10 @@ The file version of the tilemap settings. [TOML spec here](https://toml.io/en/v1
 Defaults:
 ```toml
 url = "..." # Must be a valid URL
+max_tile_zoom = 8 # The zoom level of a tile in the maximum zoom
 max_zoom_range = 32.0 # The distance that a tile of the maximum zoom level represents
-init_tile_zoom = 7.0 # The zoom to start with when opening Stencil2
+
+init_zoom = 7.0 # The zoom to start with when opening Stencil2
 ```
 
 ## `window_settings.toml`
