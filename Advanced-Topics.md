@@ -1,14 +1,57 @@
 # Configuration
-## Tile Settings
-banama
-## Window Settings
-dfsbkhfk
+## Changing the tilemap
+Open the tile settings by going under `Settings > Tilemap`. Here you can set
+- the initial zoom level
+- the tilemap to use
+
+This will be replaced with a new system in v2.2
+
+## Configuring the window
+Open the window settings by going to `Settings > Window`. Here you can set
+- the GPU backends to test for and use
+- the window mode (fullscreen, windowed, etc)
+- on Linux, the display protocol (Xorg/Wayland)
+
+## Changing hotkeys
+Coming soon in v2.2
 
 # File System Data
+The data directory of Stencil2 is
+- `%APPDATA%/Roaming/stencil2` on Windows
+- `~/Library/Application Support/stencil2` on macOS
+- `~/.local/share/stencil2` on Linux
 
 ## `tile_settings.toml`
-asdjkfhaklsjdfklsdfsdfkjgaskjfgasdofas
+The file version of the tilemap settings. [TOML spec here](https://toml.io/en/v1.0.0)
+
+Defaults:
+```toml
+url = "..." # Must be a valid URL
+max_zoom_range = 32.0 # The distance that a tile of the maximum zoom level represents
+init_tile_zoom = 7.0 # The zoom to start with when opening Stencil2
+```
 
 ## `window_settings.toml`
+The file version of the windows settings. [TOML spec here](https://toml.io/en/v1.0.0)
 
+Defaults:
+```toml
+window_mode = "Windowed" # Optional. Used by Winit to decide the type of fullscreen of the window, or whether it is fullscreen. Default values: `Windowed`, `BorderlessFullscreen`, `SizedFullscreen`, `Fullscreen`
+display_server_protocol = "Auto" # Optional, Linux only. Used by Winit to decide whether to start the window with Xorg or Wayland
+
+[backends] # Optional, each variable must be included if specified. Used by Wgpu to decide which GPU backend to render with
+vulkan = true
+metal = true
+dx12 = true
+dx11 = true
+```
 ## `logs`
+The log files output by Stencil2. Feel free to delete if it grows too long, but it may be useful for debugging
+
+# Environment Variables
+When starting Stencil2 from the command-line, you can specify some environment variables to change how it behaves
+
+These are not included within Stencil2's configuration/settings menus because they mostly serve as debugging tools
+
+- **`NO_DOWNLOAD=true`** Ignores the configured tilemap and renders a white and gray checkboard as the tilemap
+- **`RUST_LOG=...`** Configures the logger. Accepts `env_logger` syntax. Configurations with low levels set (`trace`) tend to affect both performance and disk memory. Be warned :)
