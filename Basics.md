@@ -1,6 +1,10 @@
 # Layout
 ![](https://raw.githubusercontent.com/MRT-Map/stencil2/master/.github/wiki/stencil.png)
 
+# Loading a Project
+- Under `Project` on the right panel, click `Select Folder` and select a folder with PLA files in it (or a new folder)
+- A list of namespaces will be loaded along with the default namespace `_misc`
+
 # Namespace Creation
 - Under `Project` on the right panel, input the namespace's name and click `+`
 - Remember to do this before adding anything to the namespace, in case you forget (it does not have a way to mass-move components between namespaces yet)
@@ -58,13 +62,13 @@
 - Click `Edit > Undo` on the menu or `u` on the keyboard to undo
 - Click `Edit > Redo` on the menu or `y` on the keyboard to redo
 
-# Importing and Exporting
-## Loading Namespaces
-- Under `Project` on the right panel, click `Select Folder` and select the folder with PLA files in it
-- A list of namespaces will be loaded
+# View All Components
+- You can do this under `Components` on the right panel
+- Click `View` next to a component in the list to shift the viewport to the first node of the component
 
-## Saving Namespaces
-- 
+# Saving the project
+- In `Project` on the right, Click `Save Project`
+- There is also an autosave every 1 minute
 
 # Quitting
 - Click `Stencil v(version) > Quit` on the menu or `esc` on the keyboard to quit
