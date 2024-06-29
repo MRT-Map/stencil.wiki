@@ -2,7 +2,7 @@
 ![](https://raw.githubusercontent.com/MRT-Map/stencil2/master/.github/wiki/stencil.png)
 
 # Loading a Project
-- Under `Project` on the right panel, click `Select Folder` and select a folder with PLA files in it (or a new folder)
+- Under `Project` on the right panel, click `Open` and select a folder with PLA files in it (or a new folder)
 - A list of namespaces will be loaded along with the default namespace `_misc`
 
 # Namespace Creation
@@ -59,16 +59,20 @@
 - Left-click a component to delete it
 
 ## Undo & Redo
-- Click `Edit > Undo` on the menu or `u` on the keyboard to undo
-- Click `Edit > Redo` on the menu or `y` on the keyboard to redo
+- Click `Edit > Undo` on the menu, `u` on the keyboard, or `Undo` under `History` on the right panel to undo
+- Click `Edit > Redo` on the menu, `y` on the keyboard, or `Redo` under `History` on the right panel to undo
 
 # View All Components
-- You can do this under `Components` on the right panel
-- Click `View` next to a component in the list to shift the viewport to the first node of the component
+- You can do this under `Component List` on the right panel
+- Click `Move to` next to a component in the list to shift the viewport to the first node of the component
 
 # Saving the project
-- In `Project` on the right, Click `Save Project`
+- Under `Project` on the right panel, Click `Save`
 - There is also an autosave every 1 minute
+
+# Deleting a namespace
+- Under `Project` on the right panel, hide the namespace and then click `X`
+  - Namespaces can only be removed when it has no components
 
 # Quitting
 - Click `Stencil v(version) > Quit` on the menu or `esc` on the keyboard to quit
