@@ -1,6 +1,10 @@
 # Layout
 ![](https://raw.githubusercontent.com/MRT-Map/stencil2/master/.github/wiki/stencil.png)
 
+# Namespace Creation
+- Under `Project` on the right panel, input the namespace's name and click `+`
+- Remember to do this before adding anything to the namespace, in case you forget (it does not have a way to mass-move components between namespaces yet)
+
 # Component Creation
 ## Points
 - Click `Point` on the toolbar or press `4` on the keyboard
@@ -22,6 +26,7 @@
 ## Editing Component Information
 - A panel of text boxes and sliders should appear on the left of the screen
   - `ns.` is the namespace that the component belongs to. It should be a three-letter code that your project organisers have assigned, or that you have registered
+    - If you have just created a namespace, remember to set it (before)
     - This field should be automatically prefilled the next time you edit a component's information
   - `id` should be prefilled automatically with a randomly-generated ID
   - `Displayed as` is the text that would appear on the final map
@@ -32,6 +37,7 @@
   - `Layer` controls whether the component appears below or above other components
   - In lines, `Reverse direction` reverses the order of the nodes. This is useful for one-directional components
   - A list of coordinates is shown as well below the information fields
+    - In lines, the green coordinate points to the start of the line and the red coordinate points to the end of the line. Both these coloured coordinates point to coloured handles on the component on the tilemap
 
 ## Moving Components
 - Right-click and drag the component to move it
@@ -54,14 +60,11 @@
 
 # Importing and Exporting
 ## Loading Namespaces
-- Click `File > Load namespace` on the menu or `l` on the keyboard
-- Check the PLA files that you want to be loaded and click `Select`
-- The namespaces should now be loaded if the namespace is not already loaded and there are no problems with the file
+- Under `Project` on the right panel, click `Select Folder` and select the folder with PLA files in it
+- A list of namespaces will be loaded
 
 ## Saving Namespaces
-- Click `File > Save namespaces` on the menu or `s` on the keyboard
-- Navigate to the directory that you want to save the files in and click `Select`
-- The namespaces should now be saved in the folder if there are no components with no namespaces
+- 
 
 # Quitting
 - Click `Stencil v(version) > Quit` on the menu or `esc` on the keyboard to quit
