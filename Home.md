@@ -1,5 +1,5 @@
 # Welcome to Stencil2's manual!
-_Last updated for: v2.1.0_
+_Last updated for: v2.2.0_
 
 Stencil2 is a software maintained and built by the MRT Mapping Organisation to edit map data for the street map of the MRT City Map.
 
