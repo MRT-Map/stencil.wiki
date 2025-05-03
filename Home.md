@@ -28,10 +28,14 @@ Stencil2 is a software maintained and built by the MRT Mapping Organisation to e
   * deb
     * Download the .deb file in the assets folder of the latest GitHub release
     * Extract & install the file... TODO write instructions
-  * via PKGBUILD (Arch et al)
-    * Create a new folder name and `cd` into it
-    * `curl "https://raw.githubusercontent.com/MRT-Map/stencil2/master/build/linux/PKGBUILD" -Lo PKGBUILD`
-    * `makepkg -si`
+  * Arch PKGBUILD
+    * Add to `/etc/pacman.conf`:
+```ini
+[arch-mrt-map]
+Server = https://mrt-map.github.io/arch-mrt-map/x86_64
+SigLevel = Optional TrustAll
+```
+    * `sudo pacman -Sy stencil2`
 
 # Usage
 See [Basics](Basics) and [Advanced Topics](Advanced-Topics)
