@@ -30,11 +30,11 @@ Stencil2 is a software maintained and built by the MRT Mapping Organisation to e
     * Extract & install the file... TODO write instructions
   * Arch PKGBUILD
     * Add to `/etc/pacman.conf`:
-```ini
-[arch-mrt-map]
-Server = https://mrt-map.github.io/arch-mrt-map/x86_64
-SigLevel = Optional TrustAll
-```
+      ```ini
+      [arch-mrt-map]
+      Server = https://mrt-map.github.io/arch-mrt-map/x86_64
+      SigLevel = Optional TrustAll
+      ```
     * `sudo pacman -Sy stencil2`
 
 # Usage
