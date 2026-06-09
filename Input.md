@@ -1,6 +1,6 @@
 # Input
 
-This page describes the behaviour of and notation used for keyboard and mouse inputs in Stenci3.
+This page describes the behaviour of and notation used for keyboard and mouse inputs in Stencil3.
 
 ## Keyboard
 

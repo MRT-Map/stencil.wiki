@@ -4,11 +4,11 @@ The Select Mode allows selecting of components.
 
 ## Selecting
 
-To select a component, `L-Click` it. Shift+L-click to select multiple components. If you have multiple components, `Shift+L-Click`ing selected components also deselects them one by one.
+To select a component, `L-Click` it. `Shift+L-click` to select multiple components. If you have multiple components, `Shift+L-Click`ing selected components also deselects them one by one.
 
 Select a point by clicking within its hitbox. Select a line by clicking near its outline.
 
-For areas, zooming in will reveal a transparent body which is not selectable. This is so that other components within the footprint of this area are selectable. If so, the selectable area is instead the opaque area around the edges.
+For areas, zooming in will reveal a transparent body which is not selectable. This is so that other components within the footprint of this area are selectable. The selectable area is instead the opaque area around the edges.
 
 After selecting, the [Component Editor](Component-Editor.md) will show information about the selected components.
 
