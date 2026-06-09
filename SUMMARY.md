@@ -19,14 +19,16 @@
 
 # Advanced Topics
 
-- [Settings]()
-  - [Map](Map-Settings.md)
-  - [UI](UI-Settings.md)
-  - [Shortcut](Shortcut-Settings.md)
-  - [Miscellaneous](Misc-Settings.md)
 - [Project TOML](Project-TOML.md)
 - [Directories](Directories.md)
 - [Environment Variables](Env-Variables.md)
+
+## Settings
+
+- [Map](Map-Settings.md)
+- [UI](UI-Settings.md)
+- [Shortcut](Shortcut-Settings.md)
+- [Miscellaneous](Misc-Settings.md)
 
 # Stencil2
 

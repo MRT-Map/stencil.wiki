@@ -16,6 +16,10 @@ After selecting, the [Component Editor](Component-Editor.md) will show informati
 
 `L-Click`ing and dragging will show a dashed box. When the mouse is released, any components fully within this box will be selected. You can also `Shift+L-Click` and drag to add to the existing selection.
 
+## Moving
+
+To move a component, hold `Ctrl` and drag the component.
+
 ## Clipboard
 
 `Ctrl+C` to copy and `Ctrl+X` to cut the selected components, and `Ctrl+V` to paste them. Note that components will be pasted into the namespace where the last component was created in.
