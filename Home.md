@@ -2,7 +2,7 @@
 
 _Last updated for: v3.0.0-alpha.7_
 
-This manual is best viewed in MdBook: https://mrt-map.github.io/stencil3/docs. (It is also still available on GitHub Wiki for historical purposes.)
+This manual is best viewed in MdBook: [https://mrt-map.github.io/stencil3/docs]. (It is also still available on GitHub Wiki for historical purposes.)
 
 Stencil3 is an application maintained and built by MRT Mapping Services to edit PLA3 map data for the street map of the MRT City Map.
 
