@@ -2,10 +2,12 @@
 
 [Home](Home.md)
 [Quickstart](Quickstart.md)
+[Input](Input.md)
 
 # Basics
 
 - [Layout](Layout.md)
+- [Tilemap](Tilemap.md)
 - [Select Mode](Select-Mode.md)
   - [Component Editing](Component-Editing.md)
 - [Create Mode](Create-Mode.md)
@@ -22,6 +24,7 @@
   - [UI](UI-Settings.md)
   - [Shortcut](Shortcut-Settings.md)
   - [Miscellaneous](Misc-Settings.md)
+- [Project TOML](Project-TOML.md)
 - [Directories](Directories.md)
 - [Environment Variables](Env-Variables.md)
 
