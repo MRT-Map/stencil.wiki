@@ -50,3 +50,6 @@ Stencil3 is an application maintained and built by MRT Mapping Services to edit 
      - If it's to do with toml deserialisation, check that your toml files are syntactically correct.
    - Otherwise, open an issue in this repository, and check if your issue is a duplicate of another one
    - (You can also DM me on Discord, but if you have a GitHub account **please** use issues)
+3. CJK characters aren't showing / I see black boxes as text
+   - The default font only supports Latin, Greek and Cyrillic letters. You may need to import custom fonts from your system at `Settings > UI > Custom Fonts`.
+     - Set your custom font as `Lowest` if you do not want your custom font to override the default font.
